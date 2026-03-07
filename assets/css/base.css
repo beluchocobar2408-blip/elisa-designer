@@ -1,0 +1,40 @@
+:root {
+  --color-primary: #9E6730;
+  --color-secondary: #F2F2F2;
+  --color-text: #646464;
+  --bg-basic: none;
+  --bg-flowers: none;
+  --bg-leaves: none;
+  --bg-footer: none;
+  --font-title: 'Frank Ruhl Libre', serif;
+  --font-text: 'Work Sans', sans-serif;
+  --font-other-title: 'League Script', cursive;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 62.5%;
+  scroll-behavior: smooth;
+}
+
+body {
+  position: relative;
+  font-family: var(--font-text);
+  color: var(--color-text);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+body.no-scroll {
+  overflow: hidden;
+}
+
+a{
+  text-decoration: none;
+  color: var(--color-secondary);
+}

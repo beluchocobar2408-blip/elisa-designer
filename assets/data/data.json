@@ -1,0 +1,199 @@
+{
+    "global": {
+        "backgrounds": {
+            "bgBasic": "/assets/img/background-img.webp",
+            "bgFlowers": "/assets/img/bg-flowers.webp",
+            "bgLeaves": "/assets/img/bg-leaves.webp",
+            "bgFooter": "/assets/img/Boda-recepcion-footer.webp"
+        }
+    },
+    "cover": {
+        "btnCover": "assets/icon/Sello_E_P_s1adtu.png",
+        "alt": "Sello con las letras C y P",
+        "coverText": "TOQUE PARA ABRIR",
+        "flowersMobile": {
+            "top": "assets/img/supp-removebg-preview.png",
+            "bottom": "assets/img/esquina-removebg-preview.png"
+        }
+    },
+    "invitationHeader": {
+        "imgCouple": "assets/img/Boda-Morales-Mairena.webp",
+        "alt": "Foto de Carlos y Paola",
+        "blessingText": "CON LA BENDICIÓN DE DIOS Y\nDE NUESTROS PADRES",
+        "coupleNames": {
+            "beforeNames": "Nosotros",
+            "groom": "Carlos Morales",
+            "and": "&",
+            "bride": "Paola Mairena"
+        },
+        "message": "TENEMOS EL HONOR DE INVITARLOS A\nCELEBRAR NUESTRA UNIÓN MATRIMONIAL",
+        "eventDate": {
+            "datetime": "2026-08-22T16:00:00",
+            "day": "Sábado",
+            "dayNumber": "22",
+            "monthText": "Agosto"
+        },
+        "countDownText": {
+            "days": "Days",
+            "hours": "Hours",
+            "minutes": "Minutes",
+            "seconds": "Seconds"
+        }
+    },
+    "eventDetails": {
+        "detailTitle": "Ceremonia",
+        "ceremonyDescription": "Nos llena de alegría compartir contigo este día tan especial, donde uniremos nuestras vidas en matrimonio. Gracias por acompañarnos en este momento inolvidable.",
+        "eventList": [
+            {
+                "iconSec": "assets/icon/calendar.svg",
+                "alt": "Icono de calendario",
+                "titleSec": "FECHA",
+                "descriptionSec": "SÁBADO 22 DE AGOSTO DEL 2026"
+            },
+            {
+                "iconSec": "assets/icon/clock.svg",
+                "alt": "Icono de reloj",
+                "titleSec": "HORA",
+                "descriptionSec": "4:00 P.M."
+            },
+            {
+                "iconSec": "assets/icon/location.svg",
+                "alt": "Icono de ubicación",
+                "titleSec": "CEREMONIA",
+                "descriptionSec": "PLAYA ESCONDIDA BEACH CLUB (TELA)"
+            },
+            {
+                "iconSec": "assets/icon/wine.svg",
+                "alt": "Icono de copas de vino",
+                "titleSec": "RECEPCIÓN",
+                "descriptionSec": "6:30 P.M."
+            }
+        ],
+        "iconQ": "assets/icon/quotes.svg",
+        "alt": "icono de comillas",
+        "gratefulnessText": "Agradecemos que nos acompañes a celebrar el amor y la unión que Dios ha puesto en nuestras vidas.",
+        "closingMessage": {
+            "start": "Queremos que puedan disfrutar plenamente de esta celebración tan especial para nosotros. Por ello, con mucho cariño, ",
+            "highlight": "les informamos que la boda será exclusivamente para adultos.",
+            "end": " Agradecemos su comprensión y esperamos compartir con ustedes una noche inolvidable."
+        }
+    },
+    "gallery": {
+        "video": "assets/video/ernesto_&_paola_v1 (1080p).mp4",
+        "galleryImages": [
+            {
+                "src": "assets/img/gallery/C&P-Couple-wedding-date-1024x1536.webp",
+                "alt": "Pareja reflejados en un espejo con la fecha de la boda escrita en el cristal"
+            },
+            {
+                "src": "assets/img/gallery/C&P-Couple-hug-02-1024x1536.webp",
+                "alt": "Pareja abrazados en la playa"
+            },
+            {
+                "src": "assets/img/gallery/C&P-Couple-1024x1536.webp",
+                "alt": "Pareja mirandose a los ojos en un balcon"
+            },
+            {
+                "src": "assets/img/gallery/C&P-Couple-hug-03-1024x1536.webp",
+                "alt": "Pareja abrazandose entre las olas del mar"
+            },
+            {
+                "src": "assets/img/gallery/C&P-Couple-walk-1024x1536.webp",
+                "alt": "Pareja caminando en la playa agarrados de la mano"
+            },
+            {
+                "src": "assets/img/gallery/C&P-Couple-run-02-1024x1536.webp",
+                "alt": "Pareja corriendo en la playa mirandose a los ojos y agarrados de la mano"
+            },
+            {
+                "src": "assets/img/gallery/C&P-Couple-run-1024x1536.webp",
+                "alt": "Pareja corriendo en la playa agarrados de la mano"
+            },
+            {
+                "src": "assets/img/gallery/C&P-beach-1024x1536.webp",
+                "alt": "Pareja salpicando agua en la playa"
+            },
+            {
+                "src": "assets/img/gallery/C&P-Couple-walk-02-1024x1536.webp",
+                "alt": "Pareja caminando en la playa mirandose a los ojos"
+            },
+            {
+                "src": "assets/img/gallery/C&P-Couple-02-1024x1536.webp",
+                "alt": "Pareja dandose un beso en la playa"
+            },
+            {
+                "src": "assets/img/gallery/C&P-Couple-hug-1024x1536.webp",
+                "alt": "Pareja abrazados y dandose un beso en la playa"
+            }
+        ]
+    },
+    "historySec": {
+        "couplesMessage": "Mensaje de\nCarlos y Paola",
+        "message": {
+            "quoteIcon": "assets/icon/quotes.svg",
+            "alt": "icono de comillas",
+            "historyDescription": "Así que, no son ya más dos, sino una sola carne; por tanto, lo que Dios ha unido, no lo separe el hombre.   ~ Mateo 19:6"
+        },
+        "history": {
+            "firstHighlight": "Nos conocimos en la iglesia, ",
+            "firstParagraph": "sirviendo juntos y compartiendo un mismo corazón: nuestro amor por los niños. Entre risas, oraciones y muchos momentos de servicio, Dios fue acercando nuestras vidas de una manera dulce y especial.",
+            "secondParagraph": "Con el tiempo, la distancia física nos separó, y parecía que cada uno debía seguir su camino. ",
+            "secondHighlight": "Pero para Dios no existen imposibles. ",
+            "secondParagraph2": "En su tiempo perfecto, él nos volvió a reunir, esta vez en Canadá, donde nuestras historias se cruzaron de nuevo, más fuertes y maduras que antes.",
+            "thirdHighlight": "Hoy celebramos ese milagro ",
+            "thirdParagraph": "de reencuentro y propósito. Con gratitud en el corazón y ",
+            "thirdHighlight2": "la certeza de que Dios guía cada paso, ",
+            "thirdParagraph2": "hemos decidido unir nuestras vidas en matrimonio y continuar escribiendo juntos la historia que él comenzó."
+        }
+    },
+    "dressCode": {
+        "titleDressCode": "Dress Code",
+        "descriptionDressCode": "¡Queremos que traigas los colores a nuestra boda!",
+        "maleDressCode": "Caballeros",
+        "maleDescription": "Formal de playa\nCamisa manga larga\nZapatos formales",
+        "dressCodeIcon": "assets/icon/Code-Dress.svg",
+        "alt": "icono de vestimenta formal para boda",
+        "femaleDressCode": "Damas",
+        "femaleDescription": "Formal de playa\nVestido veraniego largo,\nno blanco, ni negro"
+    },
+    "extraInfo": {
+        "gifts": "OBSEQUIOS",
+        "giftsDescription": "Estamos muy felices de compartir este día con ustedes. Su compañía es lo más importante para nosotros. Si desean hacernos un obsequio adicional, lo recibiremos con mucho agradecimiento en efectivo.",
+        "lodging": {
+            "lodgingTitle": "HOSPEDAJE",
+            "description": "Pensando en tu comodidad, te compartimos algunas opciones de hospedaje para esa noche.",
+            "lodgingList": [
+                {
+                    "hotelName": "Playa Escondida Beach Resort",
+                    "hotelReservation": "Reservaciones con Jairo",
+                    "hotelPhone": "+504 3161-6894"
+                },
+                {
+                    "hotelName": "Indura Beach & Golf Resort",
+                    "hotelReservation": "Reservaciones al",
+                    "hotelPhone": "+504 9435-1575"
+                },
+                {
+                    "hotelName": "La Ensenada Beach Resort (All Inclusive)",
+                    "hotelReservation": "Reservaciones al",
+                    "hotelPhone": "+504 9435-1575"
+                }
+            ]
+        }
+    },
+    "footer": {
+        "footerTitle": "SERA UN HONOR CONTAR CON TU PRESENCIA",
+        "footerText": "Con mucha ilusión queremos vivir este momento rodeados de personas que han formado parte de nuestra historia.",
+        "footerButton": {
+            "iconB": "assets/icon/mark.svg",
+            "alt": "Icono para guardar fecha",
+            "textB": "GUARDAR FECHA",
+            "link": "https://calendar.google.com/calendar/u/0/r/eventedit?text=Boda+Morales+Mairena&dates=20260822T220000Z/20260823T060000Z&details=¡Acompáñanos+a+celebrar+nuestro+gran+día!+Guarda+la+fecha+y+prepárate+para+una+noche+inolvidable.&location=Playa+Escondida+Beach+Club+(Tela)+Honduras&sf=true&output=xml"
+        }
+    },
+    "scrollTop": {
+        "icon": "assets/icon/top.svg",
+        "alt": "icono de flecha hacia arriba",
+        "target": "#invitation-header"
+    }
+}

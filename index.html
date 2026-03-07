@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invitación de Boda Carlos & Paola - 2026 ♥</title>
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/layout.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=League+Script&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css">
+
+</head>
+
+<body>
+    <section id="cover" class="cover__invitation">
+        <img class="cover__flower cover__flower--top" id="flower-top" alt="">
+        <img class="cover__flower cover__flower--bottom" id="flower-bottom" alt="">
+        <button class="cover__button" id="cover-open"><img class="cover__seal" id="cover-seal" alt=""></button>
+        <div class="text__curve">
+            <svg viewBox="0 70 300 90" preserveAspectRatio="xMidYMid meet">
+                <path id="curvePath" d="M 60 100 A 110 90 0 0 0 240 100" fill="transparent" />
+                <text>
+                    <textPath href="#curvePath" startOffset="50%" text-anchor="middle" class="cover__text"
+                        id="cover-text" xml:space="preserve">
+                    </textPath>
+                </text>
+            </svg>
+        </div>
+    </section>
+
+    <main class="invitation">
+        <section class="invitation__header" id="invitation-header">
+            <figure>
+                <a id="couple-link">
+                    <img id="couple-img" alt=""></a>
+            </figure>
+            <div class="invitation__content">
+                <p id="blessing-text"></p>
+                <h1 id="couple-names">
+                    <span class="before-names"></span><br>
+                    <span class="groom-name"></span><br>
+                    <span class="and"></span><br>
+                    <span class="bride-name"></span>
+                </h1>
+                <p id="message-header"></p>
+
+                <time class="event__date" id="event-date">
+                    <span class="date__day"></span>
+                    <span class="date__day-number"></span>
+                    <span class="date__month-text"></span>
+                </time>
+
+                <section id="countdown" class="count__down">
+                    <article class="date__box">
+                        <span class="count__number" id="days"></span>
+                        <span class="count__text" id="days-text"></span>
+                    </article>
+
+                    <article class="date__box">
+                        <span class="count__number" id="hours"></span>
+                        <span class="count__text" id="hours-text"></span>
+                    </article>
+
+                    <article class="date__box">
+                        <span class="count__number" id="minutes"></span>
+                        <span class="count__text" id="minutes-text"></span>
+                    </article>
+
+                    <article class="date__box">
+                        <span class="count__number" id="seconds"></span>
+                        <span class="count__text" id="seconds-text"></span>
+                    </article>
+                </section>
+            </div>
+        </section>
+
+        <section class="event__description">
+            <h2 id="event-title"></h2>
+            <p class="event__text" id="event-text"></p>
+
+            <div class="event__list">
+                <ul class="list">
+                    <li class="event__item">
+                        <img class="event__icon" alt="">
+                        <h3 class="title__event"></h3>
+                        <p class="item__description"></p>
+                    </li>
+
+                    <li class="event__item">
+                        <img class="event__icon" alt="">
+                        <h3 class="title__event"></h3>
+                        <p class="item__description"></p>
+                    </li>
+
+                    <li class="event__item">
+                        <img class="event__icon" alt="">
+                        <h3 class="title__event"></h3>
+                        <p class="item__description"></p>
+                    </li>
+
+                    <li class="event__item">
+                        <img class="event__icon" alt="">
+                        <h3 class="title__event"></h3>
+                        <p class="item__description"></p>
+                    </li>
+                </ul>
+
+                <article class="event__item-sec" id="event-gratefulness">
+                    <img class="event__icon" id="grateful-icon" alt="">
+                    <p class="event__text" id="gratefulness-text"></p>
+                </article>
+            </div>
+
+            <p class="event__text" id="closing-message">
+                <span class="event__text" id="start-text"></span>
+                <strong class="event__text" id="remark"></strong>
+                <span class="event__text" id="end-text"></span>
+            </p>
+        </section>
+
+        <section class="gallery" id="gallery">
+
+            <article class="video">
+                <video id="couple-video" controls></video>
+            </article>
+
+            <article class="gallery__images">
+            </article>
+
+        </section>
+
+        <section class="history__section">
+            <h2 class="title__sec" id="history-title"></h2>
+            <article class="message">
+                <img alt="" class="event__icon" id="history__icon">
+                <p class="history__text" id="history-text"></p>
+            </article>
+
+            <article class="history">
+                <p>
+                    <strong class="event__text" id="first-line"></strong>
+                    <span class="event__text" id="first-paragraph"></span>
+                </p>
+                <p>
+                    <span class="event__text" id="second-paragraph"></span>
+                    <strong class="event__text" id="second-line"></strong>
+                    <span class="event__text" id="second-paragraph-sec"></span>
+                </p>
+                <p>
+                    <strong class="event__text" id="third-line"></strong>
+                    <span class="event__text" id="third-paragraph"></span>
+                    <strong class="event__text" id="third-line-sec"></strong>
+                    <span class="event__text" id="third-paragraph-sec"></span>
+                </p>
+            </article>
+        </section>
+        <div class="column__two">
+            <section class="dress__code">
+
+                <h2 class="title__third" id="dress-code-title"></h2>
+                <p class="event__text" id="dress-code-text"></p>
+                <div class="dress__circle">
+                    <article>
+                        <h3 class="dress__code-title" id="dress-code-title1"></h3>
+                        <p class="event__text-dress" id="dress-code-description1"></p>
+                    </article>
+
+                    <article>
+                        <img class="vestment__icon" id="vestment-icon" alt="">
+                    </article>
+
+                    <article>
+                        <h3 class="dress__code-title" id="dress-code-title2"></h3>
+                        <p class="event__text-dress" id="dress-code-description2"></p>
+                    </article>
+                </div>
+            </section>
+
+            <section class="extra__details">
+
+                <article class="gifts">
+                    <h3 class="detail__title" id="detail__title-gifts"></h3>
+                    <p class="event__text" id="gifts-description"></p>
+                </article>
+
+                <article class="lodging">
+                    <h3 class="detail__title" id="detail__title-lodging"></h3>
+                    <p class="event__text" id="lodging-description"></p>
+                    <ul class="lodging__list">
+                        <li class="lodging__place">
+                            <h4 class="lodging__name"></h4>
+                            <p class="lodging__description"></p>
+                            <p class="lodging__phone"></p>
+                        </li>
+                        <li class="lodging__place">
+                            <h4 class="lodging__name"></h4>
+                            <p class="lodging__description"></p>
+                            <p class="lodging__phone"></p>
+                        </li>
+                        <li class="lodging__place">
+                            <h4 class="lodging__name"></h4>
+                            <p class="lodging__description"></p>
+                            <p class="lodging__phone"></p>
+                        </li>
+                    </ul>
+                </article>
+            </section>
+        </div>
+    </main>
+    <footer>
+        <section class="footer__sec">
+            <h2 id="footer__title"></h2>
+            <p id="footer__text"></p>
+            <a href="#" id="save-event-date" class="button_date">
+                <img alt="" class="mark__icon" id="mark-icon">
+            </a>
+        </section>
+    </footer>
+
+    <a class="scroll__top" id="scroll-top">
+        <img alt="" class="scroll__icon" id="scroll-icon">
+    </a>
+    <script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/state.js"></script>
+</body>
+
+</html>
