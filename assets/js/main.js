@@ -110,6 +110,7 @@ function loadGallery(gallery) {
     const img = document.createElement("img");
     img.src = image.src;
     img.alt = image.alt;
+    img.loading = "lazy";
 
     link.appendChild(img);
     item.appendChild(link);

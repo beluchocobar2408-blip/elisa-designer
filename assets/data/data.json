@@ -12,8 +12,8 @@
         "alt": "Sello con las letras C y P",
         "coverText": "TOQUE PARA ABRIR",
         "flowersMobile": {
-            "top": "assets/img/supp-removebg-preview.png",
-            "bottom": "assets/img/esquina-removebg-preview.png"
+            "top": "assets/img/supp-removebg-preview.webp",
+            "bottom": "assets/img/esquina-removebg-preview.webp"
         }
     },
     "invitationHeader": {
